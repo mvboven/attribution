@@ -56,6 +56,10 @@ Admission files have 365 rows. Columns are ISO `year` and `week`; eight age-spec
 
 Validation files have 1,460 rows and three columns: `week` (ISO Monday), `component` (pathogen), and `confirmed` (count across the eight age groups). Fractional confirmed counts result from replacing suppressed cells ("1-4" instead of "1", "2","3", or "4") by their midpoint. Validation compares these counts with the sum of age-specific posterior median fitted pathogen intensities.
 
+## Manuscript
+
+Please note that in the manuscript (to be sutmitted) the primary analysis is based on the `main diagnosis` data instead of the `all diagnoses` data. This affects figure numbering.
+
 ## Licence
 
 Code: BSD 3, see [LICENSE](LICENSE).
